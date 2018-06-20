@@ -1,4 +1,4 @@
-## Frogger
+![](https://github.com/FullStackBoez/Project/blob/master/FroggerGame/Resources/images/logo.png)
 
 Играта што ја креиравме претставува мешавина од [Класичната Frogger](http://froggerclassic.appspot.com) и мобилната игра 
 [Crossy Road](https://youtu.be/a3pTw0jmxlg) заедно со елементи од нашата имагинација.
